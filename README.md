@@ -1,6 +1,5 @@
-# Akshar Clinic — 1:1 static replica
+# Akshar Clinic
 
-A pixel/behaviour faithful copy of **https://aksharclinic.vercel.app/**
 (“Akshar Hair Transplant & Skin Treatment in Surat”), rebuilt as a fully
 **self-contained static site** — no build step, no server-side code.
 
